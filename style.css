@@ -131,8 +131,8 @@ h4 {
             /* フッター CSS */
             footer{
                 clear:both;
-                width:600px;
+                width:940px;
                 padding:20px;
                 text-align:right;
-                background-color:peru;
+                background-color:bisque;
             }
