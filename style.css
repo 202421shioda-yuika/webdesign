@@ -86,6 +86,7 @@ nav a:hover{
                 text-align:center;
                 color:darkred;
                 background-image:url(images/frame.png);
+                float: left;
             }
 .margin_p{
     margin-top:45px;
