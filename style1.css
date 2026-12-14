@@ -1,0 +1,199 @@
+@charset "UTF-8";
+/* マテリアルスイーツ　CSS　*/
+body {
+    font-family: "Yu Gothic",YuGothic,"ＭＳ Ｐゴシック",Meiryo;
+    font-size: 16px;
+    background-image: url(../images/gold_back.jpg);
+    background-repeat: repeat-y;
+}
+/* リセット　CSS　*/
+h1,h2,h3,h4,p,ul,li{
+    margin: 0;
+    padding: 0;
+}
+/* Webページのセンタリング　CSS　*/
+#wrap{
+    width: 1200px;
+    margin: 0 auto;
+}
+/* ヘッダー　CSS　*/
+header {
+    color: brown;
+    background-color: bisque;
+}
+.title_area{
+    display: flex;
+    padding: 10px;
+    align-items: center;
+}
+#logo {
+    display: block;
+}
+#head_meg {
+ margin-left: 70px;
+}
+#head_meg h1 {
+    font-size: 32px;
+    color:crimson;
+}
+#head_meg p{
+    font-size:20px;
+}
+#head_img{
+    display: block;
+}
+/* ナビゲーション css */
+nav{
+    padding:10px;
+}
+nav ul{
+    display: flex;
+    gap: 10px;
+    list-style-type:none;
+}
+nav li{
+    flex-grow: 1;
+    height:60px;
+}
+nav a{
+    display:block;
+    line-height:60px;
+    text-align:center;
+    background-color:darkred;
+   
+    color:bisque;
+    text-decoration:none;
+}
+nav a:hover{
+    background-color:brown;
+     font-weight:bold;
+}
+/* メインコンテンツ　CSS　*/
+main {
+    padding: 20px;
+    background-color: antiquewhite;
+}
+main h2{
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: darkred;
+}
+main h3 {
+    width: 200px;
+    height: 60px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 60px;
+    text-align: center;
+    color: darkred;
+    background-image: url(../images/silvarpanel.png);
+}
+main p{
+    font-size:18px;
+}
+.sec_head{
+    display:flex;
+    align-items: center;
+}
+.cake_sec{
+     display:flex;
+}
+.margin_p{
+    margin-left: 20px;
+    color: brown;
+}
+#picup_img {
+    width: 50%;
+    margin-right: 20px;
+
+}
+#picup_p{
+    width: 50%;
+    font-size:20px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: burlywood;
+}
+main h4 {
+    width: 200px;
+    height: 60px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 60px;
+    color: darkred;
+    text-align: center;
+    border-radius: 10px;
+    background-image: url(../images/goldpanel.png);
+}
+#classic {
+    display: flex;
+    column-gap: 20px;
+}
+.sweets {
+    width: 33%;
+    padding: 10px;
+    border-radius: 10px;
+    background-color:burlywood;
+}
+.sweets img{
+    width: 100%;
+}
+.merenge{
+    display:block;
+    width: 100%;
+}
+/* フッター　CSS　*/
+footer{
+    padding: 20px;
+    text-align: right;
+    background-color: bisque;
+}
+/* 問い合わせテーブル　*/
+table {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+th,td {
+    border: 1px solid #333333;
+    padding: 20px 10px;
+    line-height: 20px;
+}
+th {
+    width: 240px;
+    background-color: firebrick;
+    color: white;
+}
+td p{
+    font-weight: bold;
+    margin:8px;
+}
+td input{line-height: 30px;}
+td select{height: 30px;}
+#submit{text-align: right;}
+
+/* レスポシブルデザイン */
+/* レスポシブルデザイン */
+@media screen and (max-width:1199px) {
+    #wrap{width:100%;}
+    #logo{
+        display: block;
+        margin: 5px auto;
+        float: none;
+    }
+    #head_meg{
+        margin: 0;
+    }
+    #head_img{
+        width: 100%;
+        height: auto;
+    }
+    th{
+        width: 25%;
+        min-width: 200px;
+    }
+    textarea{width: 96%;}
+}
