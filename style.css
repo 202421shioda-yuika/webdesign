@@ -59,7 +59,7 @@ nav a{
 nav a:hover{
             color:crimson;
             font-weight:bold;
-            background-image:url(images/silver.png)
+            background-image:url(images/silver.png);
 }
             /*メインコンテンツ CSS */
             main{
@@ -140,7 +140,7 @@ h4 {
             }
 /* お問い合わせテーブル */
 table{
-            clear:bont;
+            clear:both;
             margin-top:20px;
             margin-bottom:20px;
             border-collapse:collapse;
