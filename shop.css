@@ -1,0 +1,222 @@
+@charset "UTF-8";
+
+body {
+  font-family: "Yu Gothic", YuGothic, "MS Pゴシック", Meiryo, sans-serif;
+  font-size: 16px;
+  margin: 0;
+  background-image: url("images/gold_back.jpg");
+  background-repeat: repeat-y;
+}
+
+h1, h2, h3, h4, p, ul, li {
+  margin: 0;
+  padding: 0;
+}
+
+#wrap {
+  width: 980px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+header {
+  color: brown;
+  background-color: bisque;
+  overflow: hidden;
+}
+
+#logo {
+  display: block;
+  float: left;
+  margin: 10px 0 10px 10px;
+}
+
+#head_meg {
+  float: left;
+  margin: 20px 0 0 70px;
+}
+
+h1 {
+  font-size: 28px;
+  color: crimson;
+}
+
+#head_img {
+  display: block;
+  clear: both;
+  width: 100%;
+  height: auto;
+}
+
+/* ナビゲーション */
+nav {
+  clear: both;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  overflow: hidden;
+}
+
+nav li {
+  float: left;
+  width: 160px;
+  height: 60px;
+}
+
+nav a {
+  display: block;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  color: darkred;
+  text-decoration: none;
+  background-image: url("images/gold.png");
+}
+
+nav a:hover {
+  color: crimson;
+  font-weight: bold;
+  background-image: url("images/silver.png");
+}
+
+/* メイン */
+main {
+  padding: 20px;
+  background-color: antiquewhite;
+  overflow: hidden;
+}
+
+h2 {
+  font-size: 24px;
+  color: darkred;
+  width: 400px;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  margin: 0 auto 20px;
+  background-image: url("images/silver-h2.png");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+h3 {
+  float: left;
+  clear: both;
+  width: 220px;
+  height: 70px;
+  line-height: 70px;
+  font-size: 20px;
+  color: darkred;
+  text-align: center;
+  margin: 20px 0;
+  background-image: url("images/frame.png");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.margin_p {
+  float: left;
+  margin: 45px 0 0 20px;
+  color: brown;
+}
+
+/* 店舗紹介テーブル */
+table {
+  clear: both;
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+  box-sizing: border-box;
+}
+
+th, td {
+  border: 1px solid #333333;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  word-break: break-word;
+}
+
+th {
+  width: 200px;
+  background-color: firebrick;
+  color: #ffffff;
+  text-align: center;
+}
+
+td {
+  background-color: #fffaf0;
+}
+
+/* 地図画像 */
+#map_img {
+  display: block;
+  clear: both;
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  margin-top: 15px;
+}
+
+/* フッター */
+footer {
+  clear: both;
+  padding: 20px;
+  text-align: right;
+  background-color: bisque;
+}
+
+/* レスポンシブ */
+@media screen and (max-width: 979px) {
+  #wrap {
+    width: 100%;
+  }
+
+  #logo {
+    float: none;
+    margin: 10px auto;
+  }
+
+  #head_meg {
+    float: none;
+    margin: 0;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  nav li {
+    width: 33.333%;
+    height: auto;
+  }
+
+  nav a {
+    background-size: 100% 60px;
+  }
+
+  main {
+    padding: 16px 3%;
+  }
+
+  h2 {
+    width: 320px;
+    height: 48px;
+    line-height: 48px;
+    font-size: 20px;
+    background-size: contain;
+  }
+
+  h3,
+  .margin_p {
+    float: none;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  th {
+    width: 120px;
+  }
+}
